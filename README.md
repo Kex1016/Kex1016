@@ -12,7 +12,7 @@
 <img align="top" src="assets/s10-bottom.svg" width="800" alt="haiiro.moe/~cakes"/>
 </div>
 
-<img src="assets/blog.svg" width="800" alt="@ ~/blog » cat recent.md. The computer prints a short list. It seems to be updated every hour."/>
+<img align="top" src="assets/blog.svg" width="800" alt="@ ~/blog » cat recent.md. The computer prints a short list. It seems to be updated every hour."/>
 
 <!-- BLOG-POST-LIST:START -->
 - [Haiiro version... three?](https://haiiro.moe/~cakes/posts/the-new-new-haiiro/)
